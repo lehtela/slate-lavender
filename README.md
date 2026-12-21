@@ -17,3 +17,12 @@ A calm dark charcoal and muted lavender color palette.
 | **Success** | `#7ec49b` | `126, 196, 155` |
 | **Warning** | `#e5b567` | `229, 181, 103` |
 | **Error** | `#e07a82` | `224, 122, 130` |
+
+## Avatars / Logos
+
+Two matching monochrome avatar variants styled with the **Slate Lavender** palette:
+
+| Dark Slate (`#303336` / `#a39dc4`) | Lavender (`#7b769b` / `#1e2023`) |
+| :---: | :---: |
+| ![Dark Slate Avatar](assets/avatar-dark-lavender.png) | ![Lavender Avatar](assets/avatar-lavender-bg.png) |
+| Dark slate background (`#303336`) with light lavender line art (`#a39dc4`). | Muted lavender background (`#7b769b`) with deep charcoal line art (`#1e2023`). |
